@@ -45,7 +45,8 @@ ol.publication-list {
 }
 
 .publication-text { flex: 1; }
-.title, .authors, .conference { margin: 0; }
+.title {color: #3498DB;} 
+.authors, .conference { margin: 0; }
 .links { margin-left: 20px; white-space: nowrap; }
 
 a:link, a:visited { color: #3498DB; text-decoration: none; }
